@@ -1,5 +1,5 @@
 # Matplotlib-vs-Seaborn
-LinkedIn "tek satırlık kodlar" serisi için hazırladığım pratik görselleştirme kodları ve kıyaslamalar
+LinkedIn "tek satırlık kodlar" serisi için hazırladığım pratik görselleştirme kodları ve kıyaslamalar içermektedir.
 
 Bu proje, Python'ın en popüler iki görselleştirme kütüphanesi olan **Matplotlib** ve **Seaborn** arasındaki farkları somut örneklerle ortaya koymak için hazırlanmıştır.
 
@@ -12,4 +12,3 @@ Bu proje, Python'ın en popüler iki görselleştirme kütüphanesi olan **Matpl
 - Python 3.x
 - Pandas, Matplotlib, Seaborn, Numpy
 
-## Örnek Çıktılar
